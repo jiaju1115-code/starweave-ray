@@ -38,7 +38,7 @@ def source():
         for part in ('dependencies','optionalDependencies'):
             for dep in item.get(part,{}):take(dep)
     for key in deps:take(key)
-    commands={k:package['scripts'][k] for k in ['build','build:web','build:windows','levels:star','test','test:star','typecheck','pack:star']}
+    commands={k:package['scripts'][k] for k in ['build','build:web','build:pages','build:windows','levels:star','test','test:star','typecheck','pack:star']}
     filelist={'package.json':encode(dict(entry,private=True,scripts=commands)),
         'package-lock.json':encode(dict(name=entry['name'],version=version,lockfileVersion=3,requires=True,packages=selected)),
         'README.md':game/'README.md','starweave/tsconfig.json':game/'tsconfig.json','starweave/README.md':game/'README.md'}

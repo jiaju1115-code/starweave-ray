@@ -10,6 +10,7 @@
   "private": true,
   "scripts": {
     "build": "node starweave/tools/build.cjs",
+    "build:pages": "node starweave/tools/build.cjs --pages",
     "build:web": "npm run build",
     "build:windows": "npm run build && pwsh -NoProfile -File starweave/tools/windows.ps1",
     "levels:star": "tsx starweave/tools/levels.ts && tsx starweave/tools/tides.ts && tsx starweave/tools/song.ts",
