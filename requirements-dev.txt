@@ -1,0 +1,5 @@
+# Optional. Node.js handles the web build and rule tests.
+playwright==1.62.0
+av==18.1.0
+numpy==1.26.4
+soundfile==0.12.1

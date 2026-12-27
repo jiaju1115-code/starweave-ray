@@ -1,0 +1,6 @@
+# Keep checked-in source bytes identical on Windows and Unix.
+* -text
+*.png binary
+*.jpg binary
+*.mp3 binary
+*.wav binary
